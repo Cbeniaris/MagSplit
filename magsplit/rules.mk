@@ -14,4 +14,4 @@ TAP_DANCE_ENABLE = yes
 # Module link and OLED
 UART_DRIVER_REQUIRED = yes
 OLED_ENABLE = yes
-SRC += module_link.c module_oled.c
+SRC += module_link.c oled.c
