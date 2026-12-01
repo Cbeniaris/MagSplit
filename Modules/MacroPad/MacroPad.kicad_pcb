@@ -9300,6 +9300,61 @@
 		(layer "Edge.Cuts")
 		(uuid "d0d4d42f-5c25-4f1e-8816-1ad237ca128d")
 	)
+	(gr_circle
+		(center 148.082 68.834)
+		(end 149.332 68.834)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "0c86e1ca-e903-485e-ac25-da11ba5c20d9")
+	)
+	(gr_circle
+		(center 162.56 127.762)
+		(end 163.81 127.762)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "dc55e122-6839-4a68-aa03-46567151a789")
+	)
+	(gr_circle
+		(center 181.61 70.612)
+		(end 182.86 70.612)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "4c546ad0-08af-4312-bfe5-3dad0e8cbc91")
+	)
+	(gr_circle
+		(center 181.61 127.762)
+		(end 182.86 127.762)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "29c8d635-c4ed-483b-9cf3-20789bd693b8")
+	)
+	(gr_circle
+		(center 192.786 40.894)
+		(end 194.036 40.894)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "f66e016b-916e-44f1-af49-2a9eb040cad4")
+	)
 	(gr_arc
 		(start 197.880775 37.38115)
 		(mid 200.002095 38.25983)
@@ -9343,7 +9398,7 @@
 		(uuid "cfa176c7-9c77-49f1-afe8-73c2b29642df")
 	)
 	(gr_text "@CBeniaris"
-		(at 179.07 41.402 0)
+		(at 178.435 43.815 0)
 		(layer "F.SilkS")
 		(uuid "dec30b87-b232-4cd5-84d4-fddc147b3b09")
 		(effects
@@ -9355,7 +9410,7 @@
 		)
 	)
 	(gr_text "MagSplit_Macro"
-		(at 179.07 44.577 0)
+		(at 178.181 46.609 0)
 		(layer "F.SilkS")
 		(uuid "1b569afe-ea90-459e-af2b-1983064d03ac")
 		(effects
