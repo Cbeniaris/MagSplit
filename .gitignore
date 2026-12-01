@@ -5,3 +5,7 @@
 
 # Gerber output folders
 gerbers/
+
+# ignore the magnetic connector
+magConnector.avif
+

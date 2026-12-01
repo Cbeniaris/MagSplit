@@ -9215,15 +9215,15 @@
 			(uuid "1ded1300-109c-4e8d-933a-1d17c53be627")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x05_P2.54mm_Vertical.step"
+		(model "/home/cbenaris/Documents/kicad_libaries/MG0525F-RA-1N1S/MG0525F-RA-1N1S.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz -1.5 5 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 90)
 			)
 		)
 	)

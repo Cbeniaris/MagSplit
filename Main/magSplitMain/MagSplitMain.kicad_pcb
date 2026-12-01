@@ -15772,12 +15772,6 @@
 		(path "/8d5e6a59-c2fe-44e1-a170-6a20746fd0d6")
 		(sheetname "/")
 		(sheetfile "PolarityMain.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "5")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15969,15 +15963,15 @@
 			(uuid "37215f3d-604a-4620-9b15-115004e3bf00")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x05_P2.54mm_Vertical.step"
+		(model "/home/cbenaris/Documents/kicad_libaries/MG0525F-RA-1N1S/MG0525F-RA-1N1S.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 1.4 -15.15 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -90)
 			)
 		)
 	)

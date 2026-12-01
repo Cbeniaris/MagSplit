@@ -3788,7 +3788,7 @@
 		(property "Reference" "J2"
 			(at 0 2.38 0)
 			(layer "B.SilkS")
-			(uuid "57f618d1-bce1-402f-902f-c034b57f71d8")
+			(uuid "9cb1a044-ee16-4e99-b5fb-313c798d52d7")
 			(effects
 				(font
 					(size 1 1)
@@ -3800,7 +3800,7 @@
 		(property "Value" "Conn_01x05_Pin"
 			(at 0 -12.54 0)
 			(layer "B.Fab")
-			(uuid "7063ba21-18a2-454a-ba54-1364d337db23")
+			(uuid "cc0c69e8-c47e-450c-b789-1c7718e07f2a")
 			(effects
 				(font
 					(size 1 1)
@@ -3813,7 +3813,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "5ec77f3e-63e9-4e8e-afe0-695c0ed79c92")
+			(uuid "0a0ebd21-6a17-4558-8519-ab922e3ec35c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3825,7 +3825,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "3c060bb8-e7cf-4ecd-90ba-fa8745200b2c")
+			(uuid "7c9bf925-f5ed-4e0b-a7b3-2bddb08e8580")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4046,15 +4046,15 @@
 			(uuid "3d93505f-64e7-4a0e-90fc-f77fe1ea0dd1")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x05_P2.54mm_Vertical.step"
+		(model "/home/cbenaris/Documents/kicad_libaries/MG0525F-RA-1N1S/MG0525F-RA-1N1S.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz -1.4 5 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 90)
 			)
 		)
 	)
