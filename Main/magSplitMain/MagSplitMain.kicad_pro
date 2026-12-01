@@ -530,7 +530,7 @@
       "netlist": "",
       "plot": "gerbers/",
       "specctra_dsn": "",
-      "step": "",
+      "step": "MagSplitMainBoard.stl",
       "vrml": ""
     },
     "page_layout_descr_file": ""

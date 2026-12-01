@@ -87,7 +87,7 @@
 			(outputdirectory "gerbers/")
 		)
 	)
-	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+	(footprint "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "07948fd3-11e1-4a00-95af-4046ed04b052")
 		(at 93.091 103.759)
@@ -143,7 +143,7 @@
 		)
 		(path "/48ab084f-7168-49b4-a274-156551591aca")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -367,19 +367,19 @@
 			(uuid "532aed56-0392-4738-9ddd-5d23a188398c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "${MY_LIBRARY}/beniaris_cherry_mx/gateron3pin.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -5.1 -3)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
-	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+	(footprint "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "16765ec9-698e-4731-9ddf-e1caf1fa1cb3")
 		(at 150.241 75.184)
@@ -435,7 +435,7 @@
 		)
 		(path "/c1e6a9ae-a267-4781-805d-90a0f08efbd3")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -659,19 +659,19 @@
 			(uuid "b68cbff5-ac54-44c7-877f-94c6e7ce126a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "${MY_LIBRARY}/beniaris_cherry_mx/gateron3pin.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -5.1 -3)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
-	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+	(footprint "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "1c5357f7-fe64-41d5-93b2-3e313bfb2b74")
 		(at 131.191 98.933)
@@ -727,7 +727,7 @@
 		)
 		(path "/863b4e9a-8f85-4c46-a6a2-1d33055248e4")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -951,19 +951,19 @@
 			(uuid "be79dbc3-71d1-42a0-bdbd-ffb6a0b638fc")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "${MY_LIBRARY}/beniaris_cherry_mx/gateron3pin.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -5.1 -3)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
-	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+	(footprint "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "1fa89945-e1f7-470d-bc2a-6e9b514b276a")
 		(at 188.341 103.759)
@@ -1019,7 +1019,7 @@
 		)
 		(path "/5c8b5251-f108-4e94-a302-f03c0ba062cd")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1243,19 +1243,19 @@
 			(uuid "e51487b1-7e92-4ad3-babe-416407ab484c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "${MY_LIBRARY}/beniaris_cherry_mx/gateron3pin.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -5.1 -3)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
-	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+	(footprint "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "2085ce30-e2e9-441c-987e-d20f323415cd")
 		(at 150.241 37.084)
@@ -1311,7 +1311,7 @@
 		)
 		(path "/fbecabcf-3862-4a48-804e-5b5022152bdb")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1535,19 +1535,19 @@
 			(uuid "9a2b163d-c58e-4e12-94ae-e644dddc7d50")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "${MY_LIBRARY}/beniaris_cherry_mx/gateron3pin.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -5.1 -3)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
-	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+	(footprint "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "244919ff-9a15-46c7-9b04-e14a37c0d9cd")
 		(at 131.191 79.883)
@@ -1603,7 +1603,7 @@
 		)
 		(path "/c3fc17fb-b860-49ee-8e00-468c93159292")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1827,19 +1827,19 @@
 			(uuid "e7e93df0-a33b-4b48-b89f-14dcd015fadd")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "${MY_LIBRARY}/beniaris_cherry_mx/gateron3pin.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -5.1 -3)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
-	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+	(footprint "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "32ebe6a6-4f24-4116-beb2-8dd1d244db7a")
 		(at 193.425368 130.813376 -10)
@@ -1895,7 +1895,7 @@
 		)
 		(path "/6e883c49-9fe2-4c0a-9c85-1c0d4cb95fa5")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1965,7 +1965,7 @@
 			(uuid "dcc25857-282a-45c8-9d21-c1f360540c46")
 		)
 		(fp_line
-			(start 6.985002 14.605)
+			(start 6.985001 14.605)
 			(end -12.065 14.605)
 			(stroke
 				(width 0.15)
@@ -1976,7 +1976,7 @@
 		)
 		(fp_line
 			(start 6.985 -4.445)
-			(end 6.985002 14.605)
+			(end 6.985001 14.605)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -2119,19 +2119,19 @@
 			(uuid "171b35d9-8b1f-4be0-9388-6f06e3b2ffcc")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "${MY_LIBRARY}/beniaris_cherry_mx/gateron3pin.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -5.1 -3)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
-	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+	(footprint "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "4b5af33b-6b83-402e-a013-170d38fe499c")
 		(at 131.191 41.783)
@@ -2187,7 +2187,7 @@
 		)
 		(path "/3f33e464-1989-4b28-9bc9-8077a14dcb45")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2411,19 +2411,19 @@
 			(uuid "1facaac3-c490-4a75-95d3-fab0479d0b9f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "${MY_LIBRARY}/beniaris_cherry_mx/gateron3pin.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -5.1 -3)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
-	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+	(footprint "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "63bd4031-326a-4bce-aa10-3348f1186c1b")
 		(at 93.091 65.659)
@@ -2479,7 +2479,7 @@
 		)
 		(path "/c4fc54e0-d9dd-44f3-9f9b-52aa2d93837d")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2703,19 +2703,19 @@
 			(uuid "54d300fe-3872-45a9-971c-bc6cdb5f2cf3")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "${MY_LIBRARY}/beniaris_cherry_mx/gateron3pin.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -5.1 -3)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
-	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+	(footprint "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "6eee49c8-f93f-4a39-9296-7a561f81fe5f")
 		(at 150.241 56.134)
@@ -2771,7 +2771,7 @@
 		)
 		(path "/bfac2860-835d-422e-a4c9-8cd8d3a7be44")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2995,19 +2995,19 @@
 			(uuid "6b5e9c82-ee74-43ee-91ee-9e7ac7ee4b08")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "${MY_LIBRARY}/beniaris_cherry_mx/gateron3pin.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -5.1 -3)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
-	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+	(footprint "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "743cf8e1-f50a-4c52-ba94-4bb97c9ff654")
 		(at 131.191 60.833)
@@ -3063,7 +3063,7 @@
 		)
 		(path "/c6f5dda9-1274-412b-8251-8308705e2d09")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3287,19 +3287,19 @@
 			(uuid "5d70e7dc-e330-4ec8-8b26-c37a01c87a72")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "${MY_LIBRARY}/beniaris_cherry_mx/gateron3pin.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -5.1 -3)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
-	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+	(footprint "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "74c9c736-01cf-4f52-9f4e-e25e444675ba")
 		(at 188.341 46.609)
@@ -3355,7 +3355,7 @@
 		)
 		(path "/cb792091-e528-4914-9d0a-5eaed7e62bbf")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3579,15 +3579,15 @@
 			(uuid "c87f777d-bd0f-4bba-acc2-4fe2337b4d24")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "${MY_LIBRARY}/beniaris_cherry_mx/gateron3pin.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -5.1 -3)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
@@ -3598,7 +3598,7 @@
 		(property "Reference" "J3"
 			(at 6.43 0.469 80)
 			(layer "B.SilkS")
-			(uuid "5aba7eef-78ae-4d51-8bab-3c8299c598b0")
+			(uuid "d3ce3cee-0555-4ee6-8823-8f33ac90d60b")
 			(effects
 				(font
 					(size 1 1)
@@ -3610,7 +3610,7 @@
 		(property "Value" "AudioJack3"
 			(at 0 6.25 170)
 			(layer "F.Fab")
-			(uuid "8a7ce00d-6e5a-4c7c-83bc-a3e14b0e0eee")
+			(uuid "ef4b07c7-8a52-4bf5-b05d-9627b025de23")
 			(effects
 				(font
 					(size 1 1)
@@ -3622,7 +3622,7 @@
 			(at 0 0 170)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "748622c6-3d36-4abc-83fd-a4b17d6cd5aa")
+			(uuid "7a4c07fd-09fb-4813-a98c-f7edd2db9673")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3633,7 +3633,7 @@
 			(at 0 0 170)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3b6ed8fe-8094-4613-b0b0-477d15fa0193")
+			(uuid "5ce403e4-2b8f-482d-9d02-5734c2647134")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3643,7 +3643,7 @@
 		(property ki_fp_filters "Jack*")
 		(path "/260b288a-6fb1-4629-9d12-bcd7b7cf42ff")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3822,19 +3822,19 @@
 			(uuid "883f7d99-af35-4069-9046-5f8bce6e27d6")
 		)
 		(embedded_fonts no)
-		(model "../easyECADDownloader.3dshapes/AUDIO-TH_HC-PJ-320A-3P-D.wrl"
+		(model "${MY_LIBRARY}/HC-PJ-320A-3P-D/HC-PJ-320A-3P-D-Body.stp"
 			(offset
-				(xyz -1.575 0 -2.3)
+				(xyz 5.65 2.9 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -180)
 			)
 		)
 	)
-	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+	(footprint "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "8854de84-0da4-4d5c-ba0e-eee146d41b90")
 		(at 150.241 94.234)
@@ -3890,7 +3890,7 @@
 		)
 		(path "/5a91a697-52c7-46f5-835c-9dd190b35245")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4114,19 +4114,19 @@
 			(uuid "d6844715-c250-492f-8040-60044e40ddaa")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "${MY_LIBRARY}/beniaris_cherry_mx/gateron3pin.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -5.1 -3)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
-	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+	(footprint "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "8ff9c3b7-6bd6-4b66-8400-a246d600b3c5")
 		(at 169.291 79.883)
@@ -4182,7 +4182,7 @@
 		)
 		(path "/b984052d-d89c-49e9-aa13-48845fa264d8")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4406,19 +4406,19 @@
 			(uuid "997e6263-0066-4a87-95dd-faf3eb7f3f02")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "${MY_LIBRARY}/beniaris_cherry_mx/gateron3pin.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -5.1 -3)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
-	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+	(footprint "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "94adcbc5-6665-4db4-b5c0-2ff8157a556f")
 		(at 169.291 60.833)
@@ -4474,7 +4474,7 @@
 		)
 		(path "/77d98451-6e76-483a-8f06-8681a16aea21")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4698,19 +4698,19 @@
 			(uuid "03e0fab0-227f-48d1-a1d1-953cc53fd8c4")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "${MY_LIBRARY}/beniaris_cherry_mx/gateron3pin.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -5.1 -3)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
-	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+	(footprint "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "97dd4eb0-b47b-4535-b0e8-daa324f809ed")
 		(at 112.141 103.759)
@@ -4766,7 +4766,7 @@
 		)
 		(path "/a4dd120c-6c60-447d-9840-b5990069614d")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4990,19 +4990,19 @@
 			(uuid "b54b86e0-335d-4b0c-b594-fa88217d4062")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "${MY_LIBRARY}/beniaris_cherry_mx/gateron3pin.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -5.1 -3)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
-	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+	(footprint "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "9c70c0bc-fcd9-4ce0-923f-ae4d9da9de0f")
 		(at 112.141 65.659)
@@ -5058,7 +5058,7 @@
 		)
 		(path "/f8987ae9-7b83-4fc8-b2e7-c65caa832cfe")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5282,19 +5282,19 @@
 			(uuid "3fb08ff1-b6fa-4aa0-8e38-5a057337ad26")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "${MY_LIBRARY}/beniaris_cherry_mx/gateron3pin.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -5.1 -3)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
-	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+	(footprint "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "a269f5b8-abe0-4532-ae6b-df6bc47fd827")
 		(at 93.091 46.609)
@@ -5350,7 +5350,7 @@
 		)
 		(path "/690f3231-1d54-4cd8-bfd2-5f72a42e007f")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5574,19 +5574,19 @@
 			(uuid "fca42948-f83c-4e4d-a590-1071dc105a69")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "${MY_LIBRARY}/beniaris_cherry_mx/gateron3pin.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -5.1 -3)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
-	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+	(footprint "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "a652a5f7-51de-4383-9d8b-badcd003f138")
 		(at 112.141 46.609)
@@ -5642,7 +5642,7 @@
 		)
 		(path "/c4064082-e7c6-4717-9b34-d4537daf6827")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5866,15 +5866,15 @@
 			(uuid "fb8022fd-e3ed-4edb-a21f-59080d63b4c4")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "${MY_LIBRARY}/beniaris_cherry_mx/gateron3pin.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -5.1 -3)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
@@ -5943,7 +5943,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/664da8bd-fb0a-4acb-b26a-7da1214ea858")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6170,7 +6170,7 @@
 			)
 		)
 	)
-	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+	(footprint "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "b1993f8b-b966-4407-9d78-f815dc238943")
 		(at 188.341 65.659)
@@ -6226,7 +6226,7 @@
 		)
 		(path "/89c65e36-aebe-4927-9a40-1c954d1156ce")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6450,19 +6450,19 @@
 			(uuid "db581e0c-e7c2-42bc-8323-c1bf59da19ef")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "${MY_LIBRARY}/beniaris_cherry_mx/gateron3pin.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -5.1 -3)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
-	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+	(footprint "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "b42ccaf5-cfa9-4e60-9cf0-7acd038112eb")
 		(at 93.091 84.709)
@@ -6518,7 +6518,7 @@
 		)
 		(path "/20c0e5e8-6d8c-4bed-aaae-21fe95dc6563")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6742,19 +6742,19 @@
 			(uuid "45d44f44-b67c-48bc-8fb6-3804420d99df")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "${MY_LIBRARY}/beniaris_cherry_mx/gateron3pin.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -5.1 -3)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
-	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+	(footprint "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "c3a2613f-995e-4f72-b4c9-e4996e2aff61")
 		(at 169.291 41.783)
@@ -6810,7 +6810,7 @@
 		)
 		(path "/a5971559-db79-4c9f-8c2a-657752e65318")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7034,19 +7034,19 @@
 			(uuid "e8dd57ee-5688-477e-8dcd-6831e3614c5a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "${MY_LIBRARY}/beniaris_cherry_mx/gateron3pin.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -5.1 -3)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
-	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+	(footprint "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "cf3883bd-1843-43d6-b3f2-7bd59fad95f6")
 		(at 212.180596 134.110254 -10)
@@ -7102,7 +7102,7 @@
 		)
 		(path "/7759e0bc-464c-4ab8-8522-dcd7eededbc8")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7112,7 +7112,7 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -9.525 12.064999)
+			(start -9.525 12.065)
 			(end -9.525 -1.905)
 			(stroke
 				(width 0.12)
@@ -7123,7 +7123,7 @@
 		)
 		(fp_line
 			(start -9.525 -1.905)
-			(end 4.445001 -1.905001)
+			(end 4.445 -1.905)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -7132,8 +7132,8 @@
 			(uuid "30e13c0d-c575-4f36-a438-7850dc203ec5")
 		)
 		(fp_line
-			(start 4.445001 12.064999)
-			(end -9.525 12.064999)
+			(start 4.445 12.065)
+			(end -9.525 12.065)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -7142,8 +7142,8 @@
 			(uuid "481144ac-e88d-4ec2-aeae-08ad889ab920")
 		)
 		(fp_line
-			(start 4.445001 -1.905001)
-			(end 4.445001 12.064999)
+			(start 4.445 -1.905)
+			(end 4.445 12.065)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -7152,17 +7152,17 @@
 			(uuid "6324ed55-6fd6-42c7-85b1-0b400fff9eaf")
 		)
 		(fp_line
-			(start -12.065 14.604999)
-			(end -12.065001 -4.445)
+			(start -12.065 14.605)
+			(end -12.065 -4.445)
 			(stroke
 				(width 0.15)
 				(type solid)
 			)
 			(layer "Dwgs.User")
-			(uuid "c5e6592c-7131-4267-9432-67bb952a11c9")
+			(uuid "c17336bb-6f2e-4063-b3d2-51f57f874378")
 		)
 		(fp_line
-			(start -12.065001 -4.445)
+			(start -12.065 -4.445)
 			(end 6.985 -4.445)
 			(stroke
 				(width 0.15)
@@ -7172,18 +7172,18 @@
 			(uuid "7bddd642-48a6-4db9-a519-82f2ab87c75c")
 		)
 		(fp_line
-			(start 6.985002 14.605)
-			(end -12.065 14.604999)
+			(start 6.985001 14.605)
+			(end -12.065 14.605)
 			(stroke
 				(width 0.15)
 				(type solid)
 			)
 			(layer "Dwgs.User")
-			(uuid "c17336bb-6f2e-4063-b3d2-51f57f874378")
+			(uuid "c5e6592c-7131-4267-9432-67bb952a11c9")
 		)
 		(fp_line
 			(start 6.985 -4.445)
-			(end 6.985002 14.605)
+			(end 6.985001 14.605)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -7192,7 +7192,7 @@
 			(uuid "8c1bce6c-430c-4177-bdae-bba0cf3956b1")
 		)
 		(fp_line
-			(start -9.139999 11.68)
+			(start -9.14 11.68)
 			(end -9.14 -1.52)
 			(stroke
 				(width 0.05)
@@ -7203,7 +7203,7 @@
 		)
 		(fp_line
 			(start -9.14 -1.52)
-			(end 4.059999 -1.52)
+			(end 4.06 -1.52)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -7213,7 +7213,7 @@
 		)
 		(fp_line
 			(start 4.06 11.68)
-			(end -9.139999 11.68)
+			(end -9.14 11.68)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -7222,7 +7222,7 @@
 			(uuid "04656c20-72fa-4c0f-b925-5ea74cafd94b")
 		)
 		(fp_line
-			(start 4.059999 -1.52)
+			(start 4.06 -1.52)
 			(end 4.06 11.68)
 			(stroke
 				(width 0.05)
@@ -7232,18 +7232,8 @@
 			(uuid "a1b2615f-2667-4b16-9b3b-50cd3e1f9282")
 		)
 		(fp_line
-			(start -8.889999 11.43)
-			(end -8.889999 -1.270001)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "5d0b1fcf-efe2-4ed4-962e-f95ac8bdaafb")
-		)
-		(fp_line
-			(start -8.889999 -1.270001)
-			(end 3.809999 -1.27)
+			(start -8.89 11.43)
+			(end -8.89 -1.27)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -7252,8 +7242,18 @@
 			(uuid "6a5f08ca-9c3d-4a33-a7de-fc8842382037")
 		)
 		(fp_line
+			(start -8.89 -1.27)
+			(end 3.81 -1.27)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "5d0b1fcf-efe2-4ed4-962e-f95ac8bdaafb")
+		)
+		(fp_line
 			(start 3.81 11.43)
-			(end -8.889999 11.43)
+			(end -8.89 11.43)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -7262,7 +7262,7 @@
 			(uuid "88b4dd4a-102c-4879-b5bd-548a7db86388")
 		)
 		(fp_line
-			(start 3.809999 -1.27)
+			(start 3.81 -1.27)
 			(end 3.81 11.43)
 			(stroke
 				(width 0.1)
@@ -7283,14 +7283,14 @@
 			)
 		)
 		(pad "" np_thru_hole circle
-			(at -7.619999 5.08 350)
+			(at -7.62 5.08 350)
 			(size 1.7 1.7)
 			(drill 1.7)
 			(layers "*.Cu" "*.Mask")
 			(uuid "154d0447-caaf-4243-a100-09774ec704e4")
 		)
 		(pad "" np_thru_hole circle
-			(at -2.540001 5.08 350)
+			(at -2.54 5.08 350)
 			(size 4 4)
 			(drill 4)
 			(layers "*.Cu" "*.Mask")
@@ -7326,15 +7326,15 @@
 			(uuid "1f319e58-7886-476b-89df-fd26b9da263e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "${MY_LIBRARY}/beniaris_cherry_mx/gateron3pin.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -5.1 -3)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
@@ -7389,7 +7389,7 @@
 		)
 		(path "/9a63ea75-dc66-4a5f-8e13-0f02aeea9cbd")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7736,7 +7736,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+	(footprint "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "efd5c9ab-d359-4af7-91dc-fd208ee15c9d")
 		(at 174.706544 127.518243 -10)
@@ -7792,7 +7792,7 @@
 		)
 		(path "/e253fcb0-d44f-4f14-9669-9ca8b62d112a")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7862,7 +7862,7 @@
 			(uuid "8b386a56-dd21-403d-9c84-b34b6a125295")
 		)
 		(fp_line
-			(start 6.985002 14.605)
+			(start 6.985001 14.605)
 			(end -12.065 14.605)
 			(stroke
 				(width 0.15)
@@ -7873,7 +7873,7 @@
 		)
 		(fp_line
 			(start 6.985 -4.445)
-			(end 6.985002 14.605)
+			(end 6.985001 14.605)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -8016,19 +8016,19 @@
 			(uuid "9382786f-1c60-40ec-857c-063bf2c955bb")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "${MY_LIBRARY}/beniaris_cherry_mx/gateron3pin.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -5.1 -3)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
-	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+	(footprint "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "f1993e21-f497-4231-a83d-2985c5dd1071")
 		(at 188.341 84.709)
@@ -8084,7 +8084,7 @@
 		)
 		(path "/7884c534-4ecd-4ef0-89eb-f27a2c76e3c1")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8308,19 +8308,19 @@
 			(uuid "32d4f8ce-fb29-49ae-a371-a8c738ed7eff")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "${MY_LIBRARY}/beniaris_cherry_mx/gateron3pin.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -5.1 -3)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
-	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+	(footprint "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "fecc5b53-1338-4748-af0e-3eb8259a659a")
 		(at 169.291 98.933)
@@ -8376,7 +8376,7 @@
 		)
 		(path "/62e31c29-c149-42bf-be17-e9da412e310f")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8600,19 +8600,19 @@
 			(uuid "bdc27bb2-5976-450f-a125-f89d696e27af")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "${MY_LIBRARY}/beniaris_cherry_mx/gateron3pin.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -5.1 -3)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
-	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+	(footprint "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "ff0d1254-a6a2-4c15-a7a1-87a4713128f9")
 		(at 112.141 84.709)
@@ -8668,7 +8668,7 @@
 		)
 		(path "/b573bd89-eb66-4d16-9030-0123ceef7c3c")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8892,15 +8892,15 @@
 			(uuid "62f9bf74-d860-4ce2-856b-8da340a292d6")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "${MY_LIBRARY}/beniaris_cherry_mx/gateron3pin.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -5.1 -3)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
@@ -8974,7 +8974,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/fb521cc3-f886-40d2-b76e-7053f7892638")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -9157,7 +9157,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/f1d5951f-ef35-4ba3-85f2-13f8e7a12625")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -9480,7 +9480,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/3cb8a780-db12-4246-bf45-72dc424e3f45")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -9803,7 +9803,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/f7d10bb5-e6ee-4ddf-9fb8-aa9bd5000c6d")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -10126,7 +10126,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/2714280a-0e77-4581-92c8-ff4983e19512")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -10449,7 +10449,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/c76804b0-d694-45da-8aa4-d6f4c5620245")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -10772,7 +10772,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/e0419879-158f-4de9-bbe9-20c6fe5daa00")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -11095,7 +11095,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/3e64fe26-5500-4784-91de-c410de1ce968")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -11418,7 +11418,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/19ff8e37-28f2-46af-aacc-a87e9cab77d4")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -11722,7 +11722,7 @@
 		(property ki_fp_filters "SOT?23*")
 		(path "/cb5d247b-c744-4063-9876-dc1ceb5abe16")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -12109,7 +12109,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/eab65f12-230f-4b73-aacb-d858aa0a6023")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -12432,7 +12432,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/8e85cc79-e1ee-48b8-bba8-c6551e347089")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -12736,7 +12736,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/c61a2c97-d5ee-48b9-8a1b-b9bba9cc3484")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -12919,7 +12919,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/18f467c4-10cc-4e89-9744-361638bb9071")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -13242,7 +13242,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/e591b089-54de-48ac-8eb2-f2e73f584e1d")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -13565,7 +13565,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/79f1d4e0-1efd-4ca3-be2e-031d5cb08f0f")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -13888,7 +13888,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/c7a45dea-1928-4381-9785-cdffa5b85f05")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -14211,7 +14211,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/a6bfe826-d2cc-4f89-81d4-ee29d73ef4ef")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -14534,7 +14534,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/55ea7475-dcfb-4327-b027-d7da27d6c12f")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -14829,7 +14829,7 @@
 		(property ki_fp_filters "SOT?23?6*")
 		(path "/41a9f256-f18c-47f3-be68-33c8de33c398")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -15144,7 +15144,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/77eb8c08-f16a-494d-a7aa-dd961ad31b57")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -15467,7 +15467,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/6a7f78d0-7a09-4d92-b628-027fabdb3e91")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -15710,7 +15710,7 @@
 		(property "Reference" "J2"
 			(at 0 2.38 0)
 			(layer "B.SilkS")
-			(uuid "695cbc07-9d68-4111-a88d-086c67505870")
+			(uuid "3522551f-3191-4e65-b11c-8b8ce617a8fb")
 			(effects
 				(font
 					(size 1 1)
@@ -15722,7 +15722,7 @@
 		(property "Value" "Conn_01x05_Pin"
 			(at 2.921 -5.207 90)
 			(layer "B.Fab")
-			(uuid "b8d7c91e-293d-4e2d-912f-b2fb867860f5")
+			(uuid "83fa1479-eed5-4b14-9f60-b59e78f0b2bd")
 			(effects
 				(font
 					(size 1 1)
@@ -15735,7 +15735,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "272ee28c-a702-4023-aa33-d2283132e9c1")
+			(uuid "7b6b24ef-ed84-48f1-a866-ffa0f62525c4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15747,7 +15747,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "7cabf62b-f9bc-488d-8a7c-1b033c7c2541")
+			(uuid "d93c588a-7a49-4b1b-a1fc-faa719b73328")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15771,7 +15771,13 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/8d5e6a59-c2fe-44e1-a170-6a20746fd0d6")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16064,7 +16070,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/72dbd775-d231-46f4-8235-29173d66e720")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -16387,7 +16393,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/93edbf12-cc62-4177-a6bb-8f2b8fdfa07c")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -16710,7 +16716,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/76277c96-4280-4db5-9098-3568b2e6d033")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -17033,7 +17039,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/205afc9b-0fb2-4142-80c4-8b300517fb15")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -17356,7 +17362,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/6b452c26-0b64-4ae9-a282-459e06d6585a")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -17679,7 +17685,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/7ee0b6d1-a0de-4f39-aae2-99edab5b1282")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -17983,7 +17989,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/20eb3aa4-8170-4406-85e4-370fd9756538")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -18166,7 +18172,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/9c1cd354-a0f1-432f-a166-07346bf1679f")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -18490,7 +18496,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/aebda195-55d4-4c68-8a65-b362624a9edf")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -18813,7 +18819,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/56587f8f-e80f-4f32-94fb-a1d5010486a0")
 		(sheetname "/")
-		(sheetfile "PolarityMain.kicad_sch")
+		(sheetfile "MagSplitMain.kicad_sch")
 		(units
 			(unit
 				(name "A")

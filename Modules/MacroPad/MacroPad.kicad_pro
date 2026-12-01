@@ -530,7 +530,7 @@
       "netlist": "",
       "plot": "gerbers/",
       "specctra_dsn": "",
-      "step": "MacroPad.step",
+      "step": "MacroPadBoard.stl",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -662,13 +662,18 @@
       {
         "filename": "MacroPad.kicad_sch",
         "name": "MacroPad",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "ccf90e66-e57a-41b7-b122-415fc87e61d2"
       }
     ],
     "used_designators": "",
     "variants": []
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "ccf90e66-e57a-41b7-b122-415fc87e61d2",
+      "MacroPad"
+    ]
+  ],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {

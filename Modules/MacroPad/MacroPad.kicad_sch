@@ -3979,7 +3979,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+		(property "Footprint" "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 			(at 35.56 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -4059,7 +4059,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+		(property "Footprint" "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 			(at 73.66 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -4139,7 +4139,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+		(property "Footprint" "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 			(at 54.61 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -4323,7 +4323,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+		(property "Footprint" "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 			(at 73.66 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -4593,7 +4593,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+		(property "Footprint" "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 			(at 35.56 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -4751,7 +4751,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+		(property "Footprint" "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 			(at 73.66 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -4831,7 +4831,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+		(property "Footprint" "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 			(at 54.61 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -5015,7 +5015,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+		(property "Footprint" "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 			(at 54.61 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -5095,7 +5095,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+		(property "Footprint" "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 			(at 35.56 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -5680,7 +5680,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+		(property "Footprint" "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 			(at 54.61 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -6238,7 +6238,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+		(property "Footprint" "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 			(at 35.56 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -6396,7 +6396,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+		(property "Footprint" "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 			(at 73.66 148.59 0)
 			(hide yes)
 			(show_name no)

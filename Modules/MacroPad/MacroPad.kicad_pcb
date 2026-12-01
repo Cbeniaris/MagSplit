@@ -87,7 +87,7 @@
 			(outputdirectory "gerbers/")
 		)
 	)
-	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+	(footprint "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "0b0c9556-32eb-4903-a549-b2877b2c4d34")
 		(at 174.625 75.057)
@@ -367,15 +367,15 @@
 			(uuid "d4b59361-35ad-4e02-af61-e3a6885a3559")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "${MY_LIBRARY}/beniaris_cherry_mx/gateron3pin.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -5.1 -3)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
@@ -776,7 +776,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+	(footprint "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "1e0a9ae4-616c-4e6e-b8cd-8c89cff259ef")
 		(at 193.675 94.107)
@@ -1056,15 +1056,15 @@
 			(uuid "1445c351-13db-4c09-885e-36dffdd8ff39")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "${MY_LIBRARY}/beniaris_cherry_mx/gateron3pin.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -5.1 -3)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
@@ -1360,7 +1360,7 @@
 			)
 		)
 	)
-	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+	(footprint "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "3f77dd35-8147-4458-b5d8-b2216d883d7c")
 		(at 155.575 75.057)
@@ -1640,26 +1640,26 @@
 			(uuid "558c873a-426a-4165-b253-0b86cb744f02")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "${MY_LIBRARY}/beniaris_cherry_mx/gateron3pin.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -5.1 -3)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
-	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+	(footprint "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "46ad0d3b-f7a2-4889-9dfe-ca6516df0766")
 		(at 193.675 113.157)
 		(descr "Cherry MX keyswitch, 1.00u, PCB mount, http://cherryamericas.com/wp-content/uploads/2014/12/mx_cat.pdf")
 		(tags "Cherry MX keyswitch 1.00u PCB")
 		(property "Reference" "SW9"
-			(at -7.239 -2.54 0)
+			(at -2.54 -2.794 0)
 			(layer "F.SilkS")
 			(uuid "0fcf5fdc-f2f3-46ae-836b-942fa34abc5a")
 			(effects
@@ -1932,19 +1932,19 @@
 			(uuid "9e69bcf8-d469-49e7-a869-33a01f59a628")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "${MY_LIBRARY}/beniaris_cherry_mx/gateron3pin.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -5.1 -3)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
-	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+	(footprint "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "4e9cbf5b-775a-4ea6-9512-3fcf6cce02a6")
 		(at 193.675 75.057)
@@ -2224,19 +2224,19 @@
 			(uuid "040d3439-014f-4fa5-8a6f-c8a8ffac31ac")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "${MY_LIBRARY}/beniaris_cherry_mx/gateron3pin.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -5.1 -3)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
-	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+	(footprint "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "59d349dc-26c3-47a9-b6b8-bb3b5de2eb71")
 		(at 155.575 94.107)
@@ -2516,19 +2516,19 @@
 			(uuid "80960ba5-32f4-43f2-9ced-c02510ef4e3c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "${MY_LIBRARY}/beniaris_cherry_mx/gateron3pin.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -5.1 -3)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
-	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+	(footprint "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "77edd249-c3aa-4235-8735-d22d0a4f629d")
 		(at 174.625 94.107)
@@ -2808,19 +2808,19 @@
 			(uuid "a2c9314c-4e24-475b-ab89-c82b3d9449be")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "${MY_LIBRARY}/beniaris_cherry_mx/gateron3pin.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -5.1 -3)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
-	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+	(footprint "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "7cf57f84-74cc-4782-97ce-a9aeb53e0ac6")
 		(at 155.575 113.157)
@@ -3100,15 +3100,15 @@
 			(uuid "368d267a-bb5d-4235-b2f3-6dc597ab4f20")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "${MY_LIBRARY}/beniaris_cherry_mx/gateron3pin.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -5.1 -3)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
@@ -3535,7 +3535,7 @@
 			)
 		)
 	)
-	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+	(footprint "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "8e79163c-e53f-4ab9-9d04-0c49e86297eb")
 		(at 174.625 132.207)
@@ -3815,19 +3815,19 @@
 			(uuid "209db1a6-62ee-47df-a6c7-574753666f3c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "${MY_LIBRARY}/beniaris_cherry_mx/gateron3pin.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -5.1 -3)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
-	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+	(footprint "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "a5b38b8f-deb6-4f19-add6-825f663c0dd3")
 		(at 193.675 132.207)
@@ -4107,19 +4107,19 @@
 			(uuid "e3fc5118-86ef-49fa-a677-4e76f99cbb79")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "${MY_LIBRARY}/beniaris_cherry_mx/gateron3pin.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -5.1 -3)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
-	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+	(footprint "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "ab7eff42-d0be-4e82-8151-3592481fdd0e")
 		(at 155.575 132.207)
@@ -4399,19 +4399,19 @@
 			(uuid "4b73722c-87d6-459c-86d8-6b8b6ef1f934")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "${MY_LIBRARY}/beniaris_cherry_mx/gateron3pin.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -5.1 -3)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
-	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+	(footprint "beniaris_cherry_mx:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "ef1d50f7-65a5-49b9-822f-fb5d3f370924")
 		(at 174.625 113.157)
@@ -4691,15 +4691,15 @@
 			(uuid "7e483054-7dad-42a3-87e9-ce0fe04e6433")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "${MY_LIBRARY}/beniaris_cherry_mx/gateron3pin.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -5.1 -3)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
