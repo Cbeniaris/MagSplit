@@ -492,7 +492,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "MagSplitMain.kicad_pro",
+    "filename": "MagSplitSecondary.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -530,7 +530,7 @@
       "netlist": "",
       "plot": "gerbers/",
       "specctra_dsn": "",
-      "step": "MagSplitMainBoard.stl",
+      "step": "../../caseModels/pcbReferences/MagSplitSecondaryBoard.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -660,18 +660,18 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "MagSplitMain.kicad_sch",
-        "name": "MagSplitMain",
-        "uuid": "e979a052-5be2-4eb0-9b0d-b458a63e3a1c"
+        "filename": "MagSplitSecondary.kicad_sch",
+        "name": "MagSplitSecondary",
+        "uuid": "8ff9faf9-7f07-4932-94fa-45dc2900873d"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#PWR17",
     "variants": []
   },
   "sheets": [
     [
-      "e979a052-5be2-4eb0-9b0d-b458a63e3a1c",
-      "MagSplitMain"
+      "8ff9faf9-7f07-4932-94fa-45dc2900873d",
+      "MagSplitSecondary"
     ]
   ],
   "text_variables": {},

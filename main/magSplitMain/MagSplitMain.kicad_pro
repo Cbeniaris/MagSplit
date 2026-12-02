@@ -492,7 +492,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "DialPad.kicad_pro",
+    "filename": "MagSplitMain.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -530,7 +530,7 @@
       "netlist": "",
       "plot": "gerbers/",
       "specctra_dsn": "",
-      "step": "DialPadBoard.stl",
+      "step": "MagSplitMainBoard.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -660,9 +660,9 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "DialPad.kicad_sch",
-        "name": "DialPad",
-        "uuid": "902e6fa7-3885-471c-bf90-a663461953aa"
+        "filename": "MagSplitMain.kicad_sch",
+        "name": "MagSplitMain",
+        "uuid": "e979a052-5be2-4eb0-9b0d-b458a63e3a1c"
       }
     ],
     "used_designators": "",
@@ -670,8 +670,8 @@
   },
   "sheets": [
     [
-      "902e6fa7-3885-471c-bf90-a663461953aa",
-      "DialPad"
+      "e979a052-5be2-4eb0-9b0d-b458a63e3a1c",
+      "MagSplitMain"
     ]
   ],
   "text_variables": {},

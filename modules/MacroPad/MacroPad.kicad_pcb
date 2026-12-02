@@ -9301,8 +9301,8 @@
 		(uuid "d0d4d42f-5c25-4f1e-8816-1ad237ca128d")
 	)
 	(gr_circle
-		(center 148.082 68.834)
-		(end 149.332 68.834)
+		(center 148.082 69.342)
+		(end 149.332 69.342)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -9321,17 +9321,6 @@
 		(fill no)
 		(layer "Edge.Cuts")
 		(uuid "dc55e122-6839-4a68-aa03-46567151a789")
-	)
-	(gr_circle
-		(center 181.61 70.612)
-		(end 182.86 70.612)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(fill no)
-		(layer "Edge.Cuts")
-		(uuid "4c546ad0-08af-4312-bfe5-3dad0e8cbc91")
 	)
 	(gr_circle
 		(center 181.61 127.762)
@@ -9354,6 +9343,17 @@
 		(fill no)
 		(layer "Edge.Cuts")
 		(uuid "f66e016b-916e-44f1-af49-2a9eb040cad4")
+	)
+	(gr_circle
+		(center 194.691 69.342)
+		(end 195.941 69.342)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "4c546ad0-08af-4312-bfe5-3dad0e8cbc91")
 	)
 	(gr_arc
 		(start 197.880775 37.38115)

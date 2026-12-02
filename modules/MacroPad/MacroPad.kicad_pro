@@ -492,7 +492,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "MagSplitSecondary.kicad_pro",
+    "filename": "MacroPad.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -530,7 +530,7 @@
       "netlist": "",
       "plot": "gerbers/",
       "specctra_dsn": "",
-      "step": "MagSplitSecondaryBoard.stl",
+      "step": "../../caseModels/pcbReferences/MacroPadBoard.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -660,18 +660,18 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "MagSplitSecondary.kicad_sch",
-        "name": "MagSplitSecondary",
-        "uuid": "8ff9faf9-7f07-4932-94fa-45dc2900873d"
+        "filename": "MacroPad.kicad_sch",
+        "name": "MacroPad",
+        "uuid": "ccf90e66-e57a-41b7-b122-415fc87e61d2"
       }
     ],
-    "used_designators": "#PWR17",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
     [
-      "8ff9faf9-7f07-4932-94fa-45dc2900873d",
-      "MagSplitSecondary"
+      "ccf90e66-e57a-41b7-b122-415fc87e61d2",
+      "MacroPad"
     ]
   ],
   "text_variables": {},

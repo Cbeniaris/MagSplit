@@ -492,7 +492,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "MacroPad.kicad_pro",
+    "filename": "DialPad.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -530,7 +530,7 @@
       "netlist": "",
       "plot": "gerbers/",
       "specctra_dsn": "",
-      "step": "MacroPadBoard.stl",
+      "step": "../../caseModels/pcbReferences/DialPadBoard.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -660,9 +660,9 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "MacroPad.kicad_sch",
-        "name": "MacroPad",
-        "uuid": "ccf90e66-e57a-41b7-b122-415fc87e61d2"
+        "filename": "DialPad.kicad_sch",
+        "name": "DialPad",
+        "uuid": "902e6fa7-3885-471c-bf90-a663461953aa"
       }
     ],
     "used_designators": "",
@@ -670,8 +670,8 @@
   },
   "sheets": [
     [
-      "ccf90e66-e57a-41b7-b122-415fc87e61d2",
-      "MacroPad"
+      "902e6fa7-3885-471c-bf90-a663461953aa",
+      "DialPad"
     ]
   ],
   "text_variables": {},
