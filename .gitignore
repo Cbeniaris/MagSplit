@@ -1,6 +1,5 @@
 # CAD and design files
 *.dxf
-*.FCStd
 *.FCBak
 
 # Gerber output folders
