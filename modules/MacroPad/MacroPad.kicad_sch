@@ -3645,7 +3645,7 @@
 		)
 		(uuid "a9dadf1a-3076-406b-8491-89283be554bd")
 	)
-	(label "SDA"
+	(label "SCL"
 		(at 26.67 44.45 180)
 		(effects
 			(font
@@ -3745,7 +3745,7 @@
 		)
 		(uuid "dac0f177-a721-4202-bf96-0723e2105536")
 	)
-	(label "SCL"
+	(label "SDA"
 		(at 26.67 41.91 180)
 		(effects
 			(font

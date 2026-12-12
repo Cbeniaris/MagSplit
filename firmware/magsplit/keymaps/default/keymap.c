@@ -3,7 +3,7 @@
 
 #include QMK_KEYBOARD_H
 #include "module_link.h"
-#include "module_oled.h"
+#include "oled.h"
 
 //layer declations
 enum {
@@ -24,11 +24,11 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         MO(_SYMBOL),   KC_A,    KC_S,    KC_D,     KC_F,     KC_G,     KC_H,    KC_J,    KC_K,        KC_L,    KC_SEMICOLON,  KC_ENTER,
         KC_LSFT,       KC_Z,    KC_X,    KC_C,     KC_V,     KC_B,     KC_N,    KC_M,    KC_COMMA,    KC_DOT,  KC_SLASH,      KC_LSFT,
 
-                                         KC_LCTL,  KC_SPC,   LT(_FN, KC_LGUI),          KC_LSFT, KC_BSPC, MO(_FN)
+                                         KC_LCTL,  KC_SPC,   LALT_T(KC_LGUI),          KC_LSFT, KC_BSPC, MO(_FN)
     ),
     [_SYMBOL] = LAYOUT_ortho_staggered_5x12(
         KC_GRV,  XXXXXXX,  XXXXXXX,  XXXXXXX, XXXXXXX,  XXXXXXX,  XXXXXXX,  XXXXXXX,  KC_MINUS,  KC_EQUAL,  XXXXXXX,    XXXXXXX,
-        XXXXXXX,  XXXXXXX,  XXXXXXX,  XXXXXXX, XXXXXXX,  XXXXXXX,  XXXXXXX,  XXXXXXX,  KC_LBRC,   KC_RBRC,   XXXXXXX,    KC_BACKSLASH,
+        XXXXXXX,  XXXXXXX,  XXXXXXX,  XXXXXXX, XXXXXXX,  XXXXXXX,  XXXXXXX,  XXXXXXX,  KC_LBRC,   KC_RBRC,   KC_BACKSLASH,    XXXXXXX,
         XXXXXXX,  XXXXXXX,  XXXXXXX,  XXXXXXX, XXXXXXX,  XXXXXXX,  XXXXXXX,  XXXXXXX,  XXXXXXX,   KC_QUOTE,  XXXXXXX,    XXXXXXX,
         XXXXXXX,  XXXXXXX,  XXXXXXX,  XXXXXXX, XXXXXXX,  XXXXXXX,  XXXXXXX,  XXXXXXX,  XXXXXXX,   XXXXXXX,   KC_LSFT,    XXXXXXX,
 

@@ -1,7 +1,7 @@
 // This file is included by keymap.c (it is not compiled on its own, so do not add it to rules.mk)
 //
 // To add a macro:
-// 1. Add a keycode to macroKeycodes below, above MC_END
+// 1. Add a keycode to macroKeycodes below, above FC_END
 // 2. Add a case for it in processMacro with the sequence of keycodes to tap
 // 3. Use the keycode in any layer of keymap.c
 
@@ -9,11 +9,18 @@
 #define MACRO_KEY_DELAY_MS 10
 
 // Macro keycodes continue after the last custom keycode in keymap.c
-// MC_NEW_LINE must stay first and MC_END must stay last
+// FC_NEW_LINE must stay first and FC_END must stay last
 enum macroKeycodes {
-    MC_NEW_LINE = LAYER_CYCLE + 1,
-    MC_TOGGLE_CONSTRUCTION,
-    MC_END
+    FC_NEW_LINE = LAYER_CYCLE + 1,
+    FC_TOGGLE_CONSTRUCTION,
+    FC_ADD_POINT,
+    FC_ADD_RECTANGLE,
+    FC_CIRCLE_CENTER,
+    FC_EXT_GEOMETRY,
+    FC_TRIM,
+    FC_PARALELL,
+    FC_PERPENDICULAR,
+    FC_END
 };
 
 // Taps every keycode in the sequence, in order
@@ -29,7 +36,7 @@ static void sendSequence(const uint16_t *sequence, uint8_t length) {
 
 // Returns true if the keycode is a macro, so the caller does not forward it to the keyboard
 static bool processMacro(uint16_t keycode, bool pressed) {
-    if (keycode < MC_NEW_LINE || keycode >= MC_END) {
+    if (keycode < FC_NEW_LINE || keycode >= FC_END) {
         return false;
     }
     // macros only run on press, the release is swallowed

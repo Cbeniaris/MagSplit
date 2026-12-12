@@ -31,21 +31,18 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     ),
 
     [_NUM] = LAYOUT(
-        KC_P7,   KC_P8,   KC_P9,
-        KC_P4,   KC_P5,   KC_P6,
-        KC_P1,   KC_P2,   KC_P3,
-        KC_P0, KC_PDOT, KC_PENT
+        KC_7,   KC_8,   KC_9,
+        KC_4,   KC_5,  KC_6,
+        KC_1,   KC_2,   KC_3,
+        KC_0, KC_DOT, KC_PENT
     ),
 
     [_CAD] = LAYOUT(
-        KC_0, XXXXXXX, XXXXXXX,
-        XXXXXXX, XXXXXXX, XXXXXXX,
-        XXXXXXX, XXXXXXX, XXXXXXX,
-        XXXXXXX, XXXXXXX, XXXXXXX
+        FC_TOGGLE_CONSTRUCTION, FC_EXT_GEOMETRY, FC_TRIM,
+        FC_ADD_POINT, FC_NEW_LINE, FC_ADD_RECTANGLE,
+        FC_CIRCLE_CENTER, XXXXXXX, XXXXXXX,
+        KC_0, FC_PARALELL, FC_PERPENDICULAR
     )
-
-    
-
 };
 
 // Track current layer
@@ -82,9 +79,9 @@ bool encoder_update_user(uint8_t index, bool clockwise) {
             case _CAD:
                 // Zoom
                 if (clockwise) {
-                    moduleClientTapKey(MS_WHLU);
-                } else {
                     moduleClientTapKey(MS_WHLD);
+                } else {
+                    moduleClientTapKey(MS_WHLU);
                 }
                 break;
         }
