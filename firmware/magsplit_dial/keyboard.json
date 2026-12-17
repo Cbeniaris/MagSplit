@@ -4,6 +4,7 @@
     "maintainer": "Cbeniaris",
     "development_board": "promicro",
     "features": {
+        "bootmagic": true,
         "encoder": true
     },
     "matrix_pins": {

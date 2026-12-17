@@ -12,8 +12,8 @@ enum {
 // the encoder switch always cycles layers in firmware, so its slot here is ignored
 const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     [_LAYER1] = LAYOUT(
-        XXXXXXX, XXXXXXX,
-        XXXXXXX, XXXXXXX,
+        LCTL(KC_S), XXXXXXX,
+        KC_LCTL, KC_LSFT,
             XXXXXXX
     ),
     [_LAYER2] = LAYOUT(
@@ -35,7 +35,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 
 // encoder turns per layer, counterclockwise then clockwise
 const uint16_t PROGMEM encoder_map[][NUM_ENCODERS][NUM_DIRECTIONS] = {
-    [_LAYER1] = {ENCODER_CCW_CW(MS_WHLL, MS_WHLR)},
+    [_LAYER1] = {ENCODER_CCW_CW(MS_WHLU, MS_WHLD)},
     [_LAYER2] = {ENCODER_CCW_CW(XXXXXXX, XXXXXXX)},
     [_LAYER3] = {ENCODER_CCW_CW(XXXXXXX, XXXXXXX)},
     [_LAYER4] = {ENCODER_CCW_CW(XXXXXXX, XXXXXXX)}
