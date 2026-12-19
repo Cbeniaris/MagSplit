@@ -1,4 +1,4 @@
-# MagSplit
+![alt text](firmware/magsplit/MagSplit_Logo.png)
 A wired split keyboard with ATmega32u4 promicro microcontrollers, oled displays, and magnetic connectors for module attachment
 
 ## Overview

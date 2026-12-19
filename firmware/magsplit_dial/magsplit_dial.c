@@ -1,4 +1,5 @@
 #include QMK_KEYBOARD_H
+#include <LUFA/Drivers/USB/USB.h>
 #include "module_client.h"
 
 #define LAYER_COUNT 4
@@ -10,10 +11,19 @@
 // one LED per layer, driven high to light
 static const pin_t layerLeds[LAYER_COUNT] = {F6, F7, E6, D7};
 
+// route of the keys currently held, chosen when the first key goes down so a release always follows its press
+static bool routeToHost = false;
+static uint8_t heldKeyCount = 0;
+
 static void updateLayerLeds(uint8_t activeLayer) {
     for (uint8_t i = 0; i < LAYER_COUNT; i++) {
         gpio_write_pin(layerLeds[i], i == activeLayer);
     }
+}
+
+static bool isHostEnumerated(void) {
+    // a suspended host (sleeping PC) still counts as enumerated as long as it had configured the module before suspending
+    return USB_DeviceState == DEVICE_STATE_Configured || (USB_DeviceState == DEVICE_STATE_Suspended && USB_Device_ConfigurationNumber != 0);
 }
 
 void keyboard_pre_init_kb(void) {
@@ -52,7 +62,19 @@ bool process_record_kb(uint16_t keycode, keyrecord_t *record) {
         }
         return false;
     }
-    // every other key and encoder turn is sent to the keyboard instead of the host
+    // the route is chosen when the first key goes down and kept until every key is up
+    if (record->event.pressed) {
+        if (heldKeyCount == 0) {
+            routeToHost = isHostEnumerated();
+        }
+        heldKeyCount++;
+    } else if (heldKeyCount > 0) {
+        heldKeyCount--;
+    }
+    // a module enumerated by a PC acts as a normal HID device, otherwise every other key and encoder turn is sent to the keyboard instead of the host
+    if (routeToHost) {
+        return true;
+    }
     moduleClientSendKey(keycode, record->event.pressed);
     return false;
 }

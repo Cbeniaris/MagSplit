@@ -1,4 +1,5 @@
 #include QMK_KEYBOARD_H
+#include <LUFA/Drivers/USB/USB.h>
 #include "uart.h"
 #include "module_client.h"
 #include "module_protocol.h"
@@ -22,6 +23,10 @@ static uint8_t rxIndex = 0;
 static uint8_t rxChecksum = 0;
 static uint8_t rxPayload[MODULE_PAYLOAD_MAX_LENGTH];
 static uint32_t lastByteTime = 0;
+
+// route of the keys currently held, chosen when the first key goes down so a release always follows its press
+static bool routeToHost = false;
+static uint8_t heldKeyCount = 0;
 
 static void sendPacket(uint8_t type, const uint8_t *payload, uint8_t length) {
     uint8_t checksum = type ^ length;
@@ -99,6 +104,11 @@ static void readUart(void) {
     }
 }
 
+static bool isHostEnumerated(void) {
+    // a suspended host (sleeping PC) still counts as enumerated as long as it had configured the module before suspending
+    return USB_DeviceState == DEVICE_STATE_Configured || (USB_DeviceState == DEVICE_STATE_Suspended && USB_Device_ConfigurationNumber != 0);
+}
+
 void moduleClientInit(void) {
     uart_init(MODULE_BAUD_RATE);
 }
@@ -108,6 +118,24 @@ void moduleClientTask(void) {
 }
 
 void moduleClientSendKey(uint16_t keycode, bool pressed) {
+    // the route is chosen when the first key goes down and kept until every key is up
+    if (pressed) {
+        if (heldKeyCount == 0) {
+            routeToHost = isHostEnumerated();
+        }
+        heldKeyCount++;
+    } else if (heldKeyCount > 0) {
+        heldKeyCount--;
+    }
+    // a module enumerated by a PC acts as a normal HID device, otherwise the key goes to the keyboard over UART
+    if (routeToHost) {
+        if (pressed) {
+            register_code16(keycode);
+        } else {
+            unregister_code16(keycode);
+        }
+        return;
+    }
     uint8_t payload[MODULE_KEY_PAYLOAD_LENGTH];
     payload[0] = pressed ? MODULE_KEY_PRESSED : MODULE_KEY_RELEASED;
     payload[1] = keycode & 0xFF;
